@@ -1,4 +1,4 @@
-# MDGDet
+# MDGDet 
 
 **Multi-Directional Prior-Guided Spatiotemporal Tensor Modeling for Sequential Infrared Small Target Detection**
 
