@@ -1,8 +1,5 @@
 # MDGDet 
 
-**Multi-Directional Prior-Guided Spatiotemporal Tensor Modeling for Sequential Infrared Small Target Detection**
-
-Chenhua Liu, Shaoxia Ma, Maoyong Li, Hao Li, Xu Liu, Ziyu Guan, and Ping He
 
 MDGDet separates small infrared targets from background clutter across consecutive frames. It models the background as a low-rank tensor, uses directional gradients to suppress structured clutter, and uses local geometric coherence to weight the target response.
 
